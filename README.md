@@ -83,14 +83,6 @@ PierreOlivierBrillant@github
     <img alt="Stack Overflow" src="https://img.shields.io/badge/Stack%20Overflow-FE7A16?logo=stack-overflow&logoColor=white">
 </p>
 
-### 🤖 Intelligence artificielle
-
-Mon LLM de prédilection, c'est Claude, que j'utilise au quotidien avec **Claude Code**, directement dans le terminal.
-
-<p>
-    <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?logo=claude&logoColor=white">
-</p>
-
 ## 📊 Statistiques GitHub
 
 <p align="center">
